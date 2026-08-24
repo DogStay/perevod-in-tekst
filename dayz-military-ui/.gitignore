@@ -1,0 +1,5 @@
+*.pbo
+*.bak
+*.log
+__pycache__/
+build/

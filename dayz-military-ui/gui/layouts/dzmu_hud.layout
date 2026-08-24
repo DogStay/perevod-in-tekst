@@ -1,0 +1,1845 @@
+// Сгенерировано tools/generate_layouts.py из docs/SPEC.md. Не править вручную.
+PanelWidgetClass DZMU_HudRoot
+{
+    position 0 0;
+    size 1920 1080;
+    hexactpos 1;
+    vexactpos 1;
+    hexactsize 1;
+    vexactsize 1;
+    color 0.078 0.090 0.102 0.00;
+    ignorepointer 1;
+    {
+        PanelWidgetClass w_hud_compass
+        {
+            position 600 40;
+            size 720 44;
+            hexactpos 1;
+            vexactpos 1;
+            hexactsize 1;
+            vexactsize 1;
+            color 0.118 0.137 0.157 0.65;
+            ignorepointer 1;
+            {
+                PanelWidgetClass w_hud_compass_Tick00
+                {
+                    position 10 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick01
+                {
+                    position 30 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick02
+                {
+                    position 50 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick03
+                {
+                    position 70 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick04
+                {
+                    position 90 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick05
+                {
+                    position 110 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick06
+                {
+                    position 130 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick07
+                {
+                    position 150 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick08
+                {
+                    position 170 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick09
+                {
+                    position 190 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick10
+                {
+                    position 210 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick11
+                {
+                    position 230 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick12
+                {
+                    position 250 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick13
+                {
+                    position 270 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick14
+                {
+                    position 290 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick15
+                {
+                    position 310 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick16
+                {
+                    position 330 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick17
+                {
+                    position 350 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick18
+                {
+                    position 370 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick19
+                {
+                    position 390 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick20
+                {
+                    position 410 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick21
+                {
+                    position 430 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick22
+                {
+                    position 450 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick23
+                {
+                    position 470 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick24
+                {
+                    position 490 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick25
+                {
+                    position 510 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick26
+                {
+                    position 530 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick27
+                {
+                    position 550 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick28
+                {
+                    position 570 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick29
+                {
+                    position 590 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick30
+                {
+                    position 610 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick31
+                {
+                    position 630 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick32
+                {
+                    position 650 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick33
+                {
+                    position 670 24;
+                    size 1 16;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_Tick34
+                {
+                    position 690 31;
+                    size 1 9;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_hud_compass_Point0
+                {
+                    position -20 4;
+                    size 160 22;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "З";
+                    "exact text" 1;
+                    "exact text size" 17;
+                    color 0.847 0.863 0.831 1.00;
+                    text halign 1;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_hud_compass_Point1
+                {
+                    position 100 4;
+                    size 160 22;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "СЗ";
+                    "exact text" 1;
+                    "exact text size" 17;
+                    color 0.847 0.863 0.831 1.00;
+                    text halign 1;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_hud_compass_Point2
+                {
+                    position 220 4;
+                    size 160 22;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "С";
+                    "exact text" 1;
+                    "exact text size" 17;
+                    color 0.847 0.863 0.831 1.00;
+                    text halign 1;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_hud_compass_Point3
+                {
+                    position 340 4;
+                    size 160 22;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "СВ";
+                    "exact text" 1;
+                    "exact text size" 17;
+                    color 0.847 0.863 0.831 1.00;
+                    text halign 1;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_hud_compass_Point4
+                {
+                    position 460 4;
+                    size 160 22;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "В";
+                    "exact text" 1;
+                    "exact text size" 17;
+                    color 0.847 0.863 0.831 1.00;
+                    text halign 1;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_hud_compass_Point5
+                {
+                    position 580 4;
+                    size 160 22;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "ЮВ";
+                    "exact text" 1;
+                    "exact text size" 17;
+                    color 0.847 0.863 0.831 1.00;
+                    text halign 1;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_hud_compass_Point6
+                {
+                    position 700 4;
+                    size 160 22;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "Ю";
+                    "exact text" 1;
+                    "exact text size" 17;
+                    color 0.847 0.863 0.831 1.00;
+                    text halign 1;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_hud_compass_PointerLine
+                {
+                    position 359 4;
+                    size 2 36;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.784 0.635 0.290 1.00;
+                    ignorepointer 1;
+                }
+                ImageWidgetClass w_hud_compass_PointerArrow
+                {
+                    position 350 0;
+                    size 20 10;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.784 0.635 0.290 1.00;
+                    ignorepointer 1;
+                }
+            }
+        }
+        PanelWidgetClass w_hud_vitals
+        {
+            position 60 880;
+            size 320 160;
+            hexactpos 1;
+            vexactpos 1;
+            hexactsize 1;
+            vexactsize 1;
+            color 0.078 0.090 0.102 0.00;
+            ignorepointer 1;
+            {
+                ImageWidgetClass w_vital_Health_Icon
+                {
+                    position 0 0;
+                    size 24 24;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg00
+                {
+                    position 34 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg01
+                {
+                    position 50 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg02
+                {
+                    position 66 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg03
+                {
+                    position 82 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg04
+                {
+                    position 98 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg05
+                {
+                    position 114 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg06
+                {
+                    position 130 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg07
+                {
+                    position 146 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg08
+                {
+                    position 162 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Health_Seg09
+                {
+                    position 178 6;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_vital_Health_Caption
+                {
+                    position 200 4;
+                    size 118 18;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "СЕРДЦЕ";
+                    "exact text" 1;
+                    "exact text size" 12;
+                    color 0.553 0.604 0.502 1.00;
+                    text halign 2;
+                    ignorepointer 1;
+                }
+                ImageWidgetClass w_vital_Blood_Icon
+                {
+                    position 0 32;
+                    size 24 24;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.639 0.231 0.165 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg00
+                {
+                    position 34 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg01
+                {
+                    position 50 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg02
+                {
+                    position 66 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg03
+                {
+                    position 82 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg04
+                {
+                    position 98 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg05
+                {
+                    position 114 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg06
+                {
+                    position 130 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg07
+                {
+                    position 146 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg08
+                {
+                    position 162 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Blood_Seg09
+                {
+                    position 178 38;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_vital_Blood_Caption
+                {
+                    position 200 36;
+                    size 118 18;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "КРОВЬ";
+                    "exact text" 1;
+                    "exact text size" 12;
+                    color 0.553 0.604 0.502 1.00;
+                    text halign 2;
+                    ignorepointer 1;
+                }
+                ImageWidgetClass w_vital_Hunger_Icon
+                {
+                    position 0 64;
+                    size 24 24;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg00
+                {
+                    position 34 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg01
+                {
+                    position 50 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg02
+                {
+                    position 66 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg03
+                {
+                    position 82 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg04
+                {
+                    position 98 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg05
+                {
+                    position 114 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg06
+                {
+                    position 130 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg07
+                {
+                    position 146 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg08
+                {
+                    position 162 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Hunger_Seg09
+                {
+                    position 178 70;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_vital_Hunger_Caption
+                {
+                    position 200 68;
+                    size 118 18;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "ГОЛОД";
+                    "exact text" 1;
+                    "exact text size" 12;
+                    color 0.553 0.604 0.502 1.00;
+                    text halign 2;
+                    ignorepointer 1;
+                }
+                ImageWidgetClass w_vital_Thirst_Icon
+                {
+                    position 0 96;
+                    size 24 24;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg00
+                {
+                    position 34 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg01
+                {
+                    position 50 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg02
+                {
+                    position 66 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg03
+                {
+                    position 82 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg04
+                {
+                    position 98 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg05
+                {
+                    position 114 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg06
+                {
+                    position 130 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg07
+                {
+                    position 146 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg08
+                {
+                    position 162 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Thirst_Seg09
+                {
+                    position 178 102;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_vital_Thirst_Caption
+                {
+                    position 200 100;
+                    size 118 18;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "ЖАЖДА";
+                    "exact text" 1;
+                    "exact text size" 12;
+                    color 0.553 0.604 0.502 1.00;
+                    text halign 2;
+                    ignorepointer 1;
+                }
+                ImageWidgetClass w_vital_Temperature_Icon
+                {
+                    position 0 128;
+                    size 24 24;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.553 0.604 0.502 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg00
+                {
+                    position 34 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg01
+                {
+                    position 50 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg02
+                {
+                    position 66 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg03
+                {
+                    position 82 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg04
+                {
+                    position 98 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg05
+                {
+                    position 114 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg06
+                {
+                    position 130 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg07
+                {
+                    position 146 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg08
+                {
+                    position 162 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_vital_Temperature_Seg09
+                {
+                    position 178 134;
+                    size 13 13;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_vital_Temperature_Caption
+                {
+                    position 200 132;
+                    size 118 18;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "ТЕМПЕРАТУРА";
+                    "exact text" 1;
+                    "exact text size" 12;
+                    color 0.553 0.604 0.502 1.00;
+                    text halign 2;
+                    ignorepointer 1;
+                }
+            }
+        }
+        PanelWidgetClass w_hud_quickbar
+        {
+            position 610 1000;
+            size 694 64;
+            hexactpos 1;
+            vexactpos 1;
+            hexactsize 1;
+            vexactsize 1;
+            color 0.078 0.090 0.102 0.00;
+            ignorepointer 1;
+            {
+                PanelWidgetClass w_hud_quickbar_Slot0
+                {
+                    position 0 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot0_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot0_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot0_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot0_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "1";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot1
+                {
+                    position 70 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot1_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot1_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot1_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot1_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "2";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot2
+                {
+                    position 140 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot2_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot2_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot2_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot2_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "3";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot3
+                {
+                    position 210 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot3_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot3_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot3_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot3_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "4";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot4
+                {
+                    position 280 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot4_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot4_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot4_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot4_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "5";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot5
+                {
+                    position 350 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot5_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot5_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot5_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot5_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "6";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot6
+                {
+                    position 420 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot6_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot6_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot6_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot6_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "7";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot7
+                {
+                    position 490 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot7_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot7_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot7_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot7_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "8";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot8
+                {
+                    position 560 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot8_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot8_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot8_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot8_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "9";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_hud_quickbar_Slot9
+                {
+                    position 630 0;
+                    size 64 64;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 0.65;
+                    {
+                        PanelWidgetClass w_hud_quickbar_Slot9_Frame
+                        {
+                            position 0 0;
+                            size 64 64;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_hud_quickbar_Slot9_Inner
+                        {
+                            position 1 1;
+                            size 62 62;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 0.65;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_hud_quickbar_Slot9_Icon
+                        {
+                            position 6 6;
+                            size 52 52;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.847 0.863 0.831 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_hud_quickbar_Slot9_Number
+                        {
+                            position 4 2;
+                            size 16 16;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "0";
+                            "exact text" 1;
+                            "exact text size" 12;
+                            color 0.553 0.604 0.502 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,566 @@
+// Сгенерировано tools/generate_layouts.py из docs/SPEC.md. Не править вручную.
+PanelWidgetClass DZMU_ActionsRoot
+{
+    position 0 0;
+    size 1920 1080;
+    hexactpos 1;
+    vexactpos 1;
+    hexactsize 1;
+    vexactsize 1;
+    color 0.078 0.090 0.102 0.00;
+    ignorepointer 1;
+    {
+        PanelWidgetClass w_panel_actions
+        {
+            position 120 620;
+            size 420 260;
+            hexactpos 1;
+            vexactpos 1;
+            hexactsize 1;
+            vexactsize 1;
+            color 0.118 0.137 0.157 1.00;
+            {
+                PanelWidgetClass w_panel_actions_BorderTop
+                {
+                    position 0 0;
+                    size 420 1;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.353 0.400 0.314 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_panel_actions_BorderBottom
+                {
+                    position 0 259;
+                    size 420 1;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.353 0.400 0.314 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_panel_actions_BorderLeft
+                {
+                    position 0 0;
+                    size 1 260;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.353 0.400 0.314 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_panel_actions_BorderRight
+                {
+                    position 419 0;
+                    size 1 260;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.353 0.400 0.314 1.00;
+                    ignorepointer 1;
+                }
+                TextWidgetClass w_panel_actions_Title
+                {
+                    position 16 12;
+                    size 388 24;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    text "—";
+                    "exact text" 1;
+                    "exact text size" 18;
+                    color 0.784 0.635 0.290 1.00;
+                    text halign 0;
+                    ignorepointer 1;
+                }
+                ButtonWidgetClass w_action_Take
+                {
+                    position 8 44;
+                    size 404 48;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 1.00;
+                    ignorepointer 0;
+                    {
+                        PanelWidgetClass w_action_Take_Fill
+                        {
+                            position 0 0;
+                            size 404 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_action_Take_Marker
+                        {
+                            position 0 0;
+                            size 4 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.784 0.635 0.290 1.00;
+                            ignorepointer 1;
+                            show 0;
+                        }
+                        PanelWidgetClass w_action_Take_KeyBox
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Take_Key
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "F";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 15;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 1;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_action_Take_Icon
+                        {
+                            position 58 12;
+                            size 24 24;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.553 0.604 0.502 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Take_Label
+                        {
+                            position 94 0;
+                            size 300 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "ВЗЯТЬ";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 17;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                ButtonWidgetClass w_action_Open
+                {
+                    position 8 92;
+                    size 404 48;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 1.00;
+                    ignorepointer 0;
+                    {
+                        PanelWidgetClass w_action_Open_Fill
+                        {
+                            position 0 0;
+                            size 404 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_action_Open_Marker
+                        {
+                            position 0 0;
+                            size 4 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.784 0.635 0.290 1.00;
+                            ignorepointer 1;
+                            show 0;
+                        }
+                        PanelWidgetClass w_action_Open_KeyBox
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Open_Key
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "G";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 15;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 1;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_action_Open_Icon
+                        {
+                            position 58 12;
+                            size 24 24;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.553 0.604 0.502 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Open_Label
+                        {
+                            position 94 0;
+                            size 300 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "ОТКРЫТЬ";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 17;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                ButtonWidgetClass w_action_Repair
+                {
+                    position 8 140;
+                    size 404 48;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 1.00;
+                    ignorepointer 0;
+                    {
+                        PanelWidgetClass w_action_Repair_Fill
+                        {
+                            position 0 0;
+                            size 404 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_action_Repair_Marker
+                        {
+                            position 0 0;
+                            size 4 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.784 0.635 0.290 1.00;
+                            ignorepointer 1;
+                            show 0;
+                        }
+                        PanelWidgetClass w_action_Repair_KeyBox
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Repair_Key
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "R";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 15;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 1;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_action_Repair_Icon
+                        {
+                            position 58 12;
+                            size 24 24;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.553 0.604 0.502 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Repair_Label
+                        {
+                            position 94 0;
+                            size 300 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "ПОЧИНИТЬ";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 17;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                ButtonWidgetClass w_action_Drop
+                {
+                    position 8 188;
+                    size 404 48;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.118 0.137 0.157 1.00;
+                    ignorepointer 0;
+                    {
+                        PanelWidgetClass w_action_Drop_Fill
+                        {
+                            position 0 0;
+                            size 404 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.118 0.137 0.157 1.00;
+                            ignorepointer 1;
+                        }
+                        PanelWidgetClass w_action_Drop_Marker
+                        {
+                            position 0 0;
+                            size 4 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.784 0.635 0.290 1.00;
+                            ignorepointer 1;
+                            show 0;
+                        }
+                        PanelWidgetClass w_action_Drop_KeyBox
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.224 0.259 0.184 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Drop_Key
+                        {
+                            position 14 8;
+                            size 32 32;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "X";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 15;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 1;
+                            ignorepointer 1;
+                        }
+                        ImageWidgetClass w_action_Drop_Icon
+                        {
+                            position 58 12;
+                            size 24 24;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            color 0.553 0.604 0.502 1.00;
+                            ignorepointer 1;
+                        }
+                        TextWidgetClass w_action_Drop_Label
+                        {
+                            position 94 0;
+                            size 300 48;
+                            hexactpos 1;
+                            vexactpos 1;
+                            hexactsize 1;
+                            vexactsize 1;
+                            text "ВЫБРОСИТЬ";
+                            text valign 1;
+                            "exact text" 1;
+                            "exact text size" 17;
+                            color 0.847 0.863 0.831 1.00;
+                            text halign 0;
+                            ignorepointer 1;
+                        }
+                    }
+                }
+                PanelWidgetClass w_progress_action_Track
+                {
+                    position 0 254;
+                    size 420 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.145 0.165 0.145 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action
+                {
+                    position 0 254;
+                    size 0 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.784 0.635 0.290 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch1
+                {
+                    position 42 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch2
+                {
+                    position 84 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch3
+                {
+                    position 126 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch4
+                {
+                    position 168 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch5
+                {
+                    position 210 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch6
+                {
+                    position 252 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch7
+                {
+                    position 294 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch8
+                {
+                    position 336 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+                PanelWidgetClass w_progress_action_Notch9
+                {
+                    position 378 254;
+                    size 1 6;
+                    hexactpos 1;
+                    vexactpos 1;
+                    hexactsize 1;
+                    vexactsize 1;
+                    color 0.078 0.090 0.102 1.00;
+                    ignorepointer 1;
+                }
+            }
+        }
+    }
+}
